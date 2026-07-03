@@ -1,0 +1,1224 @@
+{
+  "default_candidate": "best13",
+  "alternative_candidates": [
+    "frontier6",
+    "routeaug6",
+    "formal4",
+    "blend1",
+    "blend2",
+    "blend3",
+    "cut6",
+    "softldcal",
+    "teacher11",
+    "subset18"
+  ],
+  "search_config": {
+    "max_rules": 1,
+    "candidate_rule_pool": 24,
+    "max_thresholds_per_feature": 32,
+    "max_class_diff": 1,
+    "target_qwk": 0.85,
+    "target_accuracy": 0.7,
+    "target_macro_f1": 0.7
+  },
+  "num_candidate_rules": 24,
+  "num_target_passing_rulesets": 24,
+  "best_result": {
+    "rule_count": 1,
+    "rule_names": [
+      "frontier6__1to0__ref_margin_ge_0p388644"
+    ],
+    "rules": [
+      {
+        "name": "frontier6__1to0__ref_margin_ge_0p388644",
+        "candidate_name": "frontier6",
+        "pair_from": 1,
+        "pair_to": 0,
+        "feature_name": "ref_margin",
+        "op": ">=",
+        "threshold": 0.388644,
+        "val_switch_count": 3,
+        "train_switch_count": 6,
+        "val_metrics": {
+          "accuracy": 0.710204081632653,
+          "macro_f1": 0.7077468113809173,
+          "qwk": 0.8533461031964564,
+          "mae": 0.37142857142857144
+        }
+      }
+    ],
+    "train_switch_count": 6,
+    "val_switch_count": 3,
+    "test_switch_count": 5,
+    "train_metrics": {
+      "accuracy": 0.8591426071741033,
+      "macro_f1": 0.7493515792165837,
+      "qwk": 0.9605398935419999,
+      "mae": 0.14173228346456693
+    },
+    "val_metrics": {
+      "accuracy": 0.710204081632653,
+      "macro_f1": 0.7077468113809173,
+      "qwk": 0.8533461031964564,
+      "mae": 0.37142857142857144
+    },
+    "test_metrics": {
+      "accuracy": 0.5918367346938775,
+      "macro_f1": 0.5722471373304573,
+      "qwk": 0.8306914870643113,
+      "mae": 0.4816326530612245
+    }
+  },
+  "best_conservative_result": {
+    "rule_count": 1,
+    "rule_names": [
+      "frontier6__1to0__ref_margin_ge_0p300516"
+    ],
+    "rules": [
+      {
+        "name": "frontier6__1to0__ref_margin_ge_0p300516",
+        "candidate_name": "frontier6",
+        "pair_from": 1,
+        "pair_to": 0,
+        "feature_name": "ref_margin",
+        "op": ">=",
+        "threshold": 0.300516,
+        "val_switch_count": 5,
+        "train_switch_count": 12,
+        "val_metrics": {
+          "accuracy": 0.7020408163265306,
+          "macro_f1": 0.7015353948596983,
+          "qwk": 0.851795105021702,
+          "mae": 0.3795918367346939
+        }
+      }
+    ],
+    "train_switch_count": 12,
+    "val_switch_count": 5,
+    "test_switch_count": 7,
+    "train_metrics": {
+      "accuracy": 0.8643919510061242,
+      "macro_f1": 0.7528045389626121,
+      "qwk": 0.9620890429075605,
+      "mae": 0.13648293963254593
+    },
+    "val_metrics": {
+      "accuracy": 0.7020408163265306,
+      "macro_f1": 0.7015353948596983,
+      "qwk": 0.851795105021702,
+      "mae": 0.3795918367346939
+    },
+    "test_metrics": {
+      "accuracy": 0.5836734693877551,
+      "macro_f1": 0.5661635742648756,
+      "qwk": 0.8292726991173283,
+      "mae": 0.4897959183673469
+    }
+  },
+  "top_rulesets": [
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 3,
+      "test_switch_count": 5,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7493515792165837,
+        "qwk": 0.9605398935419999,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.710204081632653,
+        "macro_f1": 0.7077468113809173,
+        "qwk": 0.8533461031964564,
+        "mae": 0.37142857142857144
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5722471373304573,
+        "qwk": 0.8306914870643113,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 2,
+      "val_switch_count": 4,
+      "test_switch_count": 4,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7482153654538233,
+        "qwk": 0.9599844440891968,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7061224489795919,
+        "macro_f1": 0.704649450117832,
+        "qwk": 0.8525689810799809,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.5752643987890708,
+        "qwk": 0.8314052376686272,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__1to0__ref_conf_ge_0p606887"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_conf_ge_0p606887",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.606887,
+          "val_switch_count": 2,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7052205882352942,
+            "qwk": 0.8519492752979232,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 2,
+      "val_switch_count": 2,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7482153654538233,
+        "qwk": 0.9599844440891968,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7061224489795919,
+        "macro_f1": 0.7052205882352942,
+        "qwk": 0.8519492752979232,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5877551020408164,
+        "macro_f1": 0.5702192610408654,
+        "qwk": 0.8285827274663098,
+        "mae": 0.4857142857142857
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 5,
+      "val_switch_count": 2,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8530183727034121,
+        "macro_f1": 0.743815851040731,
+        "qwk": 0.958737202554053,
+        "mae": 0.14785651793525809
+      },
+      "val_metrics": {
+        "accuracy": 0.7061224489795919,
+        "macro_f1": 0.7068656417741783,
+        "qwk": 0.8513017788448665,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5736717943239682,
+        "qwk": 0.8321266000672105,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 4,
+      "test_switch_count": 5,
+      "train_metrics": {
+        "accuracy": 0.8521434820647419,
+        "macro_f1": 0.7429274898223219,
+        "qwk": 0.9584951723794319,
+        "mae": 0.14873140857392825
+      },
+      "val_metrics": {
+        "accuracy": 0.7061224489795919,
+        "macro_f1": 0.7057985072597749,
+        "qwk": 0.8512792130117298,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5796837385506313,
+        "qwk": 0.8374367033350795,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 2,
+      "test_switch_count": 1,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7508186184419883,
+        "qwk": 0.9609082437527208,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5735070581592321,
+        "qwk": 0.8289315202401941,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 2,
+      "test_switch_count": 1,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7508186184419883,
+        "qwk": 0.9609082437527208,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5735070581592321,
+        "qwk": 0.8289315202401941,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "softldcal__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 2,
+      "test_switch_count": 1,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7508186184419883,
+        "qwk": 0.9609082437527208,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5735070581592321,
+        "qwk": 0.8289315202401941,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "teacher11__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 2,
+      "test_switch_count": 1,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7508186184419883,
+        "qwk": 0.9609082437527208,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5735070581592321,
+        "qwk": 0.8289315202401941,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "formal4__2to1__ref_expected_ge_1p735717"
+      ],
+      "rules": [
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 4,
+      "val_switch_count": 2,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7492339942082895,
+        "qwk": 0.9604270163323108,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.576374497026671,
+        "qwk": 0.8299880854183851,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "subset18__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 3,
+      "val_switch_count": 2,
+      "test_switch_count": 1,
+      "train_metrics": {
+        "accuracy": 0.8600174978127734,
+        "macro_f1": 0.7501149145248255,
+        "qwk": 0.9606690041758928,
+        "mae": 0.14085739282589677
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7040084989170354,
+        "qwk": 0.8534885173912655,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5735070581592321,
+        "qwk": 0.8289315202401941,
+        "mae": 0.4816326530612245
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__alt_conf_le_0p794599"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__alt_conf_le_0p794599",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.794599,
+          "val_switch_count": 4,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7029816058513242,
+            "qwk": 0.8534662834086162,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 3,
+      "val_switch_count": 4,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7470961801339825,
+        "qwk": 0.9597038263642583,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7029816058513242,
+        "qwk": 0.8534662834086162,
+        "mae": 0.37551020408163266
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5736717943239682,
+        "qwk": 0.8321266000672105,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p300516"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p300516",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.300516,
+          "val_switch_count": 5,
+          "train_switch_count": 12,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7015353948596983,
+            "qwk": 0.851795105021702,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 12,
+      "val_switch_count": 5,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8643919510061242,
+        "macro_f1": 0.7528045389626121,
+        "qwk": 0.9620890429075605,
+        "mae": 0.13648293963254593
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7015353948596983,
+        "qwk": 0.851795105021702,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5836734693877551,
+        "macro_f1": 0.5661635742648756,
+        "qwk": 0.8292726991173283,
+        "mae": 0.4897959183673469
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 8,
+      "val_switch_count": 1,
+      "test_switch_count": 3,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7456914028935043,
+        "qwk": 0.959458980149206,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.5765571288632515,
+        "qwk": 0.8331834807126584,
+        "mae": 0.47346938775510206
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 1,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8538932633420823,
+        "macro_f1": 0.7444405018622959,
+        "qwk": 0.9589777866540897,
+        "mae": 0.14698162729658792
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.576374497026671,
+        "qwk": 0.8299880854183851,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "softldcal__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 6,
+      "val_switch_count": 1,
+      "test_switch_count": 3,
+      "train_metrics": {
+        "accuracy": 0.8521434820647419,
+        "macro_f1": 0.7429274898223219,
+        "qwk": 0.9584951723794319,
+        "mae": 0.14873140857392825
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.5765571288632515,
+        "qwk": 0.8331834807126584,
+        "mae": 0.47346938775510206
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 5,
+      "val_switch_count": 1,
+      "test_switch_count": 4,
+      "train_metrics": {
+        "accuracy": 0.8530183727034121,
+        "macro_f1": 0.743815851040731,
+        "qwk": 0.958737202554053,
+        "mae": 0.14785651793525809
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5918367346938775,
+        "macro_f1": 0.5712213438735178,
+        "qwk": 0.8321016861853276,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "formal4__2to1__alt_conf_ge_0p810422"
+      ],
+      "rules": [
+        {
+          "name": "formal4__2to1__alt_conf_ge_0p810422",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": ">=",
+          "threshold": 0.810422,
+          "val_switch_count": 1,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 4,
+      "val_switch_count": 1,
+      "test_switch_count": 0,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7492339942082895,
+        "qwk": 0.9604270163323108,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5877551020408164,
+        "macro_f1": 0.5706378302950511,
+        "qwk": 0.8278751118189951,
+        "mae": 0.4857142857142857
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "teacher11__2to1__ref_conf_ge_0p534188"
+      ],
+      "rules": [
+        {
+          "name": "teacher11__2to1__ref_conf_ge_0p534188",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.534188,
+          "val_switch_count": 1,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 3,
+      "val_switch_count": 1,
+      "test_switch_count": 0,
+      "train_metrics": {
+        "accuracy": 0.8547681539807525,
+        "macro_f1": 0.745586812938561,
+        "qwk": 0.9592212374584411,
+        "mae": 0.14610673665791776
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035023981094234,
+        "qwk": 0.850219772864187,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5877551020408164,
+        "macro_f1": 0.5706378302950511,
+        "qwk": 0.8278751118189951,
+        "mae": 0.4857142857142857
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p192216"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p192216",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.192216,
+          "val_switch_count": 3,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7024608638527079,
+            "qwk": 0.850197044554831,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 8,
+      "val_switch_count": 3,
+      "test_switch_count": 5,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7456914028935043,
+        "qwk": 0.959458980149206,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7024608638527079,
+        "qwk": 0.850197044554831,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5796837385506313,
+        "qwk": 0.8374367033350795,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "subset18__2to1__ref_expected_ge_1p735717"
+      ],
+      "rules": [
+        {
+          "name": "subset18__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 5,
+          "train_switch_count": 9,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035508645477,
+            "qwk": 0.8501743093466413,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 9,
+      "val_switch_count": 5,
+      "test_switch_count": 2,
+      "train_metrics": {
+        "accuracy": 0.8652668416447944,
+        "macro_f1": 0.7539015207802336,
+        "qwk": 0.9621127877760003,
+        "mae": 0.13560804899387577
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7035508645477,
+        "qwk": 0.8501743093466413,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.576374497026671,
+        "qwk": 0.8299880854183851,
+        "mae": 0.4775510204081633
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_expected_ge_1p804756"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_expected_ge_1p804756",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.804756,
+          "val_switch_count": 5,
+          "train_switch_count": 11,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7012847762056623,
+            "qwk": 0.8501743093466413,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 11,
+      "val_switch_count": 5,
+      "test_switch_count": 4,
+      "train_metrics": {
+        "accuracy": 0.8617672790901137,
+        "macro_f1": 0.7509517649676283,
+        "qwk": 0.9611461467601098,
+        "mae": 0.13910761154855644
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7012847762056623,
+        "qwk": 0.8501743093466413,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.57944356609574,
+        "qwk": 0.8342405182084445,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p441015"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p441015",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.441015,
+          "val_switch_count": 5,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7012847762056623,
+            "qwk": 0.8501743093466413,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 8,
+      "val_switch_count": 5,
+      "test_switch_count": 5,
+      "train_metrics": {
+        "accuracy": 0.8538932633420823,
+        "macro_f1": 0.7441758993883046,
+        "qwk": 0.9589763489605062,
+        "mae": 0.14698162729658792
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7012847762056623,
+        "qwk": 0.8501743093466413,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5796837385506313,
+        "qwk": 0.8374367033350795,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 1,
+      "rule_names": [
+        "routeaug6__2to1__ref_expected_ge_1p801767"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_expected_ge_1p801767",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.801767,
+          "val_switch_count": 7,
+          "train_switch_count": 11,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7024033084808947,
+            "qwk": 0.8501515672364761,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 11,
+      "val_switch_count": 7,
+      "test_switch_count": 4,
+      "train_metrics": {
+        "accuracy": 0.8617672790901137,
+        "macro_f1": 0.7509517649676283,
+        "qwk": 0.9611461467601098,
+        "mae": 0.13910761154855644
+      },
+      "val_metrics": {
+        "accuracy": 0.7020408163265306,
+        "macro_f1": 0.7024033084808947,
+        "qwk": 0.8501515672364761,
+        "mae": 0.3795918367346939
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.57944356609574,
+        "qwk": 0.8342405182084445,
+        "mae": 0.46938775510204084
+      }
+    }
+  ]
+}

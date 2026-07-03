@@ -1,0 +1,153 @@
+{
+  "target_raw_split_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_raw_split.csv",
+  "target_idspae_recon_split_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_idspae_recon_split.csv",
+  "target_ncbt_idspae_recon_split_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_ncbt_idspae_recon_split.csv",
+  "target_image_root": "/data/home/panxing/pythonProject/KneeXray/data/source_B",
+  "image_level_split_only": true,
+  "deduplication": {
+    "seed": 42,
+    "original_rows": 1650,
+    "deduplicated_rows": 1633,
+    "removed_duplicate_rows": 17,
+    "duplicate_hashes": 15,
+    "duplicate_rows": 32,
+    "deduplicated_label_counts": {
+      "0": 513,
+      "1": 474,
+      "2": 227,
+      "3": 213,
+      "4": 206
+    },
+    "deduplicated_split_counts": {
+      "test": 245,
+      "train": 1143,
+      "val": 245
+    },
+    "per_class_split_counts": {
+      "0": {
+        "train": 359,
+        "val": 77,
+        "test": 77
+      },
+      "1": {
+        "train": 332,
+        "val": 71,
+        "test": 71
+      },
+      "2": {
+        "train": 159,
+        "val": 34,
+        "test": 34
+      },
+      "3": {
+        "train": 149,
+        "val": 32,
+        "test": 32
+      },
+      "4": {
+        "train": 144,
+        "val": 31,
+        "test": 31
+      }
+    }
+  },
+  "raw_original_label_counts": {
+    "0": 514,
+    "1": 477,
+    "2": 232,
+    "3": 221,
+    "4": 206
+  },
+  "raw_split_counts": {
+    "test": 245,
+    "train": 1143,
+    "val": 245
+  },
+  "raw_label_counts": {
+    "0": 513,
+    "1": 474,
+    "2": 227,
+    "3": 213,
+    "4": 206
+  },
+  "support_sets": [
+    {
+      "shot_per_class": 5,
+      "seed": 42,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot05_seed42.csv",
+      "counts": {
+        "0": 5,
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5
+      },
+      "num_samples": 25
+    },
+    {
+      "shot_per_class": 5,
+      "seed": 52,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot05_seed52.csv",
+      "counts": {
+        "0": 5,
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5
+      },
+      "num_samples": 25
+    },
+    {
+      "shot_per_class": 5,
+      "seed": 62,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot05_seed62.csv",
+      "counts": {
+        "0": 5,
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5
+      },
+      "num_samples": 25
+    },
+    {
+      "shot_per_class": 10,
+      "seed": 42,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot10_seed42.csv",
+      "counts": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "num_samples": 50
+    },
+    {
+      "shot_per_class": 10,
+      "seed": 52,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot10_seed52.csv",
+      "counts": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "num_samples": 50
+    },
+    {
+      "shot_per_class": 10,
+      "seed": 62,
+      "csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/support_sets/ncbt_idspae_support_shot10_seed62.csv",
+      "counts": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "num_samples": 50
+    }
+  ]
+}

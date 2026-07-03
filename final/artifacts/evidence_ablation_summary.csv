@@ -1,0 +1,32 @@
+source,run,description,split,accuracy,macro_f1,qwk,mae,note
+D2 Protocol A/B,M1,source-only zero-shot baseline,target-test,0.24897959183673468,0.2580517578825926,0.5122126436781609,1.0204081632653061,Existing D2 image-level protocol table
+D2 Protocol A/B,M2,NCBT-only zero-shot ablation,target-test,0.4204081632653061,0.3993061553218603,0.6817151952894647,0.7714285714285715,Existing D2 image-level protocol table
+D2 Protocol A/B,M3,IDSP-AE-only zero-shot ablation,target-test,0.33877551020408164,0.35498374107532926,0.5795579352004393,0.9142857142857143,Existing D2 image-level protocol table
+D2 Protocol A/B,M4,Innovation 1: NCBT + IDSP-AE,target-test,0.39591836734693875,0.3900642619083398,0.6534557668296144,0.8122448979591836,Existing D2 image-level protocol table
+D2 Protocol A/B,M5,ordinal head baseline,target-test,0.2979591836734694,0.3103762932595885,0.5549365708922462,0.9469387755102041,Existing D2 image-level protocol table
+D2 Protocol A/B,M6,prototype calibration baseline,target-test,0.35918367346938773,0.332251525348512,0.6283290257332285,0.8489795918367347,Existing D2 image-level protocol table
+D2 Protocol A/B,M7,Innovation 2 only: tuned gap-init + KL1-focused cutpoints,target-test,0.3306122448979592,0.3290493036260288,0.6261329121021095,0.8612244897959184,Existing D2 image-level protocol table
+D2 Protocol A/B,M8,Innovation 1 backbone + ordinal head,target-test,0.3224489795918367,0.3301687781891021,0.5604177683765204,0.9469387755102041,Existing D2 image-level protocol table
+D2 Protocol A/B,M9,Innovation 1 + Innovation 2 full zero-shot model,target-test,0.30612244897959184,0.3213049792837027,0.5662719289472105,0.9387755102040817,Existing D2 image-level protocol table
+D2 Protocol C mean,C1-5shot,few-shot target calibration mean over support seeds,target-test,,0.3291648857560878,0.5778792472383479,0.9306122448979591,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C2-5shot,few-shot target calibration mean over support seeds,target-test,,0.3151061957801555,0.6008080180002575,0.8802721088435375,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C3-5shot,few-shot target calibration mean over support seeds,target-test,,0.3525317458531225,0.6265078518230407,0.8462585034013607,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C4-5shot,few-shot target calibration mean over support seeds,target-test,,0.3127162272204461,0.599601986577614,0.8829931972789117,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C1-10shot,few-shot target calibration mean over support seeds,target-test,,0.32519515428571094,0.5742050413993239,0.9333333333333332,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C2-10shot,few-shot target calibration mean over support seeds,target-test,,0.3151257779114606,0.6020556150265749,0.8789115646258504,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C3-10shot,few-shot target calibration mean over support seeds,target-test,,0.3743686338199845,0.6567687422475371,0.7687074829931974,Supplementary; not part of final D3 two-innovation claim
+D2 Protocol C mean,C4-10shot,few-shot target calibration mean over support seeds,target-test,,0.31381645106747547,0.6053957569597674,0.8761904761904762,Supplementary; not part of final D3 two-innovation claim
+D3 best13 default,best13,D3 default/final comparison,target-val,0.697959,0.700144,0.849138,0.383673,D3 public-target protocol; target-test not used for selection
+D3 best13 default,best13,D3 default/final comparison,target-test,0.587755,0.570638,0.827875,0.485714,D3 public-target protocol; target-test not used for selection
+D3 final rule router,rule_router_round1_goal085_acc070,D3 default/final comparison,target-val,0.722449,0.718428,0.859822,0.355102,D3 public-target protocol; target-test not used for selection
+D3 final rule router,rule_router_round1_goal085_acc070,D3 default/final comparison,target-test,0.600000,0.578310,0.835946,0.469388,D3 public-target protocol; target-test not used for selection
+D3 rule-router ablation,one-rule promoted,best target-passing one-rule control,target-val,0.710204,0.707747,0.853346,0.371429,formal rerun in final/controls/rule_router_one_rule_max1; rules=1; switches=3
+D3 rule-router ablation,one-rule promoted,best target-passing one-rule control,target-test,0.591837,0.572247,0.830691,0.481633,formal rerun in final/controls/rule_router_one_rule_max1; rules=1; switches=5
+D3 rule-router ablation,single-rule conservative,rule-count/conservative control,target-val,0.702041,0.701535,0.851795,0.379592,rules=1; switches=5
+D3 rule-router ablation,single-rule conservative,rule-count/conservative control,target-test,0.583673,0.566164,0.829273,0.489796,rules=1; switches=7
+D3 rule-router ablation,two-rule middle,rule-count middle control,target-val,0.718367,0.714514,0.855497,0.363265,formal rerun in final/controls/rule_router_two_rule_max2; rules=2; switches=5
+D3 rule-router ablation,two-rule middle,rule-count middle control,target-test,0.595918,0.575346,0.834900,0.473469,formal rerun in final/controls/rule_router_two_rule_max2; rules=2; switches=7
+D3 rule-router ablation,three-rule final,rule-count/conservative control,target-val,0.722449,0.718428,0.859822,0.355102,rules=3; switches=7
+D3 rule-router ablation,three-rule final,rule-count/conservative control,target-test,0.600000,0.578310,0.835946,0.469388,rules=3; switches=8
+D3 rule-router ablation,unconstrained max_class_diff=4,constraint-removal control,target-val,0.722449,0.718428,0.859822,0.355102,formal rerun in final/controls/rule_router_unconstrained_maxclassdiff4; same promoted rules as final
+D3 rule-router ablation,unconstrained max_class_diff=4,constraint-removal control,target-test,0.600000,0.578310,0.835946,0.469388,formal rerun in final/controls/rule_router_unconstrained_maxclassdiff4; same promoted rules as final

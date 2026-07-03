@@ -1,0 +1,17 @@
+block,run,role,split,accuracy,macro_f1,qwk,mae,note
+D2 zero-shot bridge,M1,source-only zero-shot baseline,target-test,0.248980,0.258052,0.512213,1.020408,Image-level target raw split; no target fitting
+D2 zero-shot bridge,M2,NCBT-only zero-shot ablation,target-test,0.420408,0.399306,0.681715,0.771429,Image-level target raw split; no target fitting
+D2 zero-shot bridge,M3,IDSP-AE-only zero-shot ablation,target-test,0.338776,0.354984,0.579558,0.914286,Image-level target raw split; no target fitting
+D2 zero-shot bridge,M4,NCBT + IDSP-AE zero-shot,target-test,0.395918,0.390064,0.653456,0.812245,Image-level target NCBT+IDSP-AE recon chain; no target fitting
+D3 target-protocol progression,blend_round1_frontier3_goalgap,early probability blend,target-val,0.677551,0.681268,0.834889,0.412245,Uses target-train/val protocol; not directly comparable to D2 zero-shot
+D3 target-protocol progression,blend_round1_frontier3_goalgap,early probability blend,target-test,0.587755,0.569744,0.825772,0.489796,Uses target-train/val protocol; target-test not used for selection
+D3 target-protocol progression,blend_round2_main_teacher11_goalgap_fine,refined probability blend,target-val,0.681633,0.683292,0.835249,0.408163,Uses target-train/val protocol; refined static blend
+D3 target-protocol progression,blend_round2_main_teacher11_goalgap_fine,refined probability blend,target-test,0.595918,0.583097,0.832467,0.473469,Uses target-train/val protocol; target-test not used for selection
+D3 target-protocol progression,cutpoint_round6_stack14_refined_fixed,cutpoint ordinal calibration,target-val,0.661224,0.669591,0.827027,0.432653,Uses target-train/val protocol; ordinal calibration control
+D3 target-protocol progression,cutpoint_round6_stack14_refined_fixed,cutpoint ordinal calibration,target-test,0.587755,0.584171,0.821566,0.493878,Uses target-train/val protocol; target-test not used for selection
+D3 target-protocol progression,stack_round16_teacher11_hiacc_repro,ordinal feature stacking,target-val,0.665306,0.661525,0.821306,0.432653,Uses target-train/val protocol; ordinal-feature alternative
+D3 target-protocol progression,stack_round16_teacher11_hiacc_repro,ordinal feature stacking,target-test,0.600000,0.575638,0.838449,0.465306,Uses target-train/val protocol; stronger test QWK than best13 but weaker validation gate
+D3 target-protocol progression,best13,promoted probability-fusion anchor,target-val,0.697959,0.700144,0.849138,0.383673,Validation-safe default predictor for final router
+D3 target-protocol progression,best13,promoted probability-fusion anchor,target-test,0.587755,0.570638,0.827875,0.485714,Target-test not used for selection
+D3 target-protocol progression,rule_router_round1_goal085_acc070,final adjacent-grade router,target-val,0.722449,0.718428,0.859822,0.355102,Promoted final result
+D3 target-protocol progression,rule_router_round1_goal085_acc070,final adjacent-grade router,target-test,0.600000,0.578310,0.835946,0.469388,Promoted final result; small positive shift over best13

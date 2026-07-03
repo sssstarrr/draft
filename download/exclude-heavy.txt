@@ -1,0 +1,10 @@
+D3/experiments/
+D3/t5/checkpoints/
+D3/archive/
+D1/a2/
+D1/a4/
+D1/a5/
+D2/c2/
+D2/c4/
+**/__pycache__/
+*.pyc

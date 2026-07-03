@@ -1,0 +1,4256 @@
+{
+  "default_candidate": "best13",
+  "alternative_candidates": [
+    "frontier6",
+    "routeaug6",
+    "formal4",
+    "blend1",
+    "blend2",
+    "blend3",
+    "cut6",
+    "softldcal",
+    "teacher11",
+    "subset18"
+  ],
+  "search_config": {
+    "max_rules": 3,
+    "candidate_rule_pool": 24,
+    "max_thresholds_per_feature": 32,
+    "max_class_diff": 1,
+    "target_qwk": 0.85,
+    "target_accuracy": 0.7,
+    "target_macro_f1": 0.7
+  },
+  "num_candidate_rules": 24,
+  "num_target_passing_rulesets": 2300,
+  "best_result": {
+    "rule_count": 3,
+    "rule_names": [
+      "frontier6__1to0__ref_margin_ge_0p388644",
+      "frontier6__2to1__ref_conf_le_0p394121",
+      "routeaug6__2to1__ref_conf_ge_0p530801"
+    ],
+    "rules": [
+      {
+        "name": "frontier6__1to0__ref_margin_ge_0p388644",
+        "candidate_name": "frontier6",
+        "pair_from": 1,
+        "pair_to": 0,
+        "feature_name": "ref_margin",
+        "op": ">=",
+        "threshold": 0.388644,
+        "val_switch_count": 3,
+        "train_switch_count": 6,
+        "val_metrics": {
+          "accuracy": 0.710204081632653,
+          "macro_f1": 0.7077468113809173,
+          "qwk": 0.8533461031964564,
+          "mae": 0.37142857142857144
+        }
+      },
+      {
+        "name": "frontier6__2to1__ref_conf_le_0p394121",
+        "candidate_name": "frontier6",
+        "pair_from": 2,
+        "pair_to": 1,
+        "feature_name": "ref_conf",
+        "op": "<=",
+        "threshold": 0.394121,
+        "val_switch_count": 2,
+        "train_switch_count": 6,
+        "val_metrics": {
+          "accuracy": 0.7020408163265306,
+          "macro_f1": 0.7040084989170354,
+          "qwk": 0.8534885173912655,
+          "mae": 0.37551020408163266
+        }
+      },
+      {
+        "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+        "candidate_name": "routeaug6",
+        "pair_from": 2,
+        "pair_to": 1,
+        "feature_name": "ref_conf",
+        "op": ">=",
+        "threshold": 0.530801,
+        "val_switch_count": 2,
+        "train_switch_count": 5,
+        "val_metrics": {
+          "accuracy": 0.7061224489795919,
+          "macro_f1": 0.7068656417741783,
+          "qwk": 0.8513017788448665,
+          "mae": 0.37551020408163266
+        }
+      }
+    ],
+    "train_switch_count": 17,
+    "val_switch_count": 7,
+    "test_switch_count": 8,
+    "train_metrics": {
+      "accuracy": 0.8582677165354331,
+      "macro_f1": 0.7475006718382271,
+      "qwk": 0.9602916514457822,
+      "mae": 0.1426071741032371
+    },
+    "val_metrics": {
+      "accuracy": 0.7224489795918367,
+      "macro_f1": 0.7184277904072202,
+      "qwk": 0.8598217889409793,
+      "mae": 0.3551020408163265
+    },
+    "test_metrics": {
+      "accuracy": 0.6,
+      "macro_f1": 0.5783095524277556,
+      "qwk": 0.8359462413437072,
+      "mae": 0.46938775510204084
+    }
+  },
+  "best_conservative_result": {
+    "rule_count": 1,
+    "rule_names": [
+      "frontier6__1to0__ref_margin_ge_0p300516"
+    ],
+    "rules": [
+      {
+        "name": "frontier6__1to0__ref_margin_ge_0p300516",
+        "candidate_name": "frontier6",
+        "pair_from": 1,
+        "pair_to": 0,
+        "feature_name": "ref_margin",
+        "op": ">=",
+        "threshold": 0.300516,
+        "val_switch_count": 5,
+        "train_switch_count": 12,
+        "val_metrics": {
+          "accuracy": 0.7020408163265306,
+          "macro_f1": 0.7015353948596983,
+          "qwk": 0.851795105021702,
+          "mae": 0.3795918367346939
+        }
+      }
+    ],
+    "train_switch_count": 12,
+    "val_switch_count": 5,
+    "test_switch_count": 7,
+    "train_metrics": {
+      "accuracy": 0.8643919510061242,
+      "macro_f1": 0.7528045389626121,
+      "qwk": 0.9620890429075605,
+      "mae": 0.13648293963254593
+    },
+    "val_metrics": {
+      "accuracy": 0.7020408163265306,
+      "macro_f1": 0.7015353948596983,
+      "qwk": 0.851795105021702,
+      "mae": 0.3795918367346939
+    },
+    "test_metrics": {
+      "accuracy": 0.5836734693877551,
+      "macro_f1": 0.5661635742648756,
+      "qwk": 0.8292726991173283,
+      "mae": 0.4897959183673469
+    }
+  },
+  "top_rulesets": [
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 7,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 7,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 7,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 7,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "formal4__2to1__ref_expected_ge_1p735717"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 7,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.746802942592588,
+        "qwk": 0.9600530890652442,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "subset18__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 7,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.746802942592588,
+        "qwk": 0.9600530890652442,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7184277904072202,
+        "qwk": 0.8598217889409793,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "frontier6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "routeaug6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "softldcal__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "teacher11__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "formal4__2to1__ref_expected_ge_1p735717"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 15,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7459091418431869,
+        "qwk": 0.9598117427501821,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "subset18__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 15,
+      "val_switch_count": 9,
+      "test_switch_count": 11,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7459091418431869,
+        "qwk": 0.9598117427501821,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.717335740969847,
+        "qwk": 0.8598006467668312,
+        "mae": 0.3551020408163265
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5844803038333406,
+        "qwk": 0.8412033116131151,
+        "mae": 0.45714285714285713
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "formal4__2to1__alt_conf_ge_0p810422"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__alt_conf_ge_0p810422",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": ">=",
+          "threshold": 0.810422,
+          "val_switch_count": 1,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 6,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.746802942592588,
+        "qwk": 0.9600530890652442,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7179055415396475,
+        "qwk": 0.8565726450239489,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.5753461689849201,
+        "qwk": 0.8348999550748177,
+        "mae": 0.47346938775510206
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__alt_conf_le_0p690802",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 6,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8547681539807525,
+        "macro_f1": 0.7446556685716816,
+        "qwk": 0.9593318675988249,
+        "mae": 0.14610673665791776
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7179055415396475,
+        "qwk": 0.8565726450239489,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5783095524277556,
+        "qwk": 0.8359462413437072,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_ge_0p486181",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 12,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8538932633420823,
+        "macro_f1": 0.7440297129158978,
+        "qwk": 0.9590919426011385,
+        "mae": 0.14698162729658792
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7179055415396475,
+        "qwk": 0.8565726450239489,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5785134573246222,
+        "qwk": 0.8391096594689409,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 12,
+      "val_switch_count": 6,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8538932633420823,
+        "macro_f1": 0.7440297129158978,
+        "qwk": 0.9590919426011385,
+        "mae": 0.14698162729658792
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7179055415396475,
+        "qwk": 0.8565726450239489,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.5959183673469388,
+        "macro_f1": 0.5731221877526425,
+        "qwk": 0.8380392749897384,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "formal4__2to1__alt_conf_ge_0p810422"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__alt_conf_ge_0p810422",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": ">=",
+          "threshold": 0.810422,
+          "val_switch_count": 1,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 15,
+      "val_switch_count": 8,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7459091418431869,
+        "qwk": 0.9598117427501821,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7167951001760416,
+        "qwk": 0.8565510144336116,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5814957165969411,
+        "qwk": 0.8401564086500033,
+        "mae": 0.46122448979591835
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 8,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8547681539807525,
+        "macro_f1": 0.7446556685716816,
+        "qwk": 0.9593318675988249,
+        "mae": 0.14610673665791776
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7167951001760416,
+        "qwk": 0.8565510144336116,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5814957165969411,
+        "qwk": 0.8401564086500033,
+        "mae": 0.46122448979591835
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "subset18__2to1__ref_expected_ge_1p735717",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p530801"
+      ],
+      "rules": [
+        {
+          "name": "subset18__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 5,
+          "train_switch_count": 9,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035508645477,
+            "qwk": 0.8501743093466413,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 20,
+      "val_switch_count": 10,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8626421697287839,
+        "macro_f1": 0.7505810893902921,
+        "qwk": 0.9614929159430445,
+        "mae": 0.13823272090988625
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7179285753654983,
+        "qwk": 0.8565293773179777,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "subset18__2to1__ref_expected_ge_1p735717",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "subset18__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 5,
+          "train_switch_count": 9,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035508645477,
+            "qwk": 0.8501743093466413,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 21,
+      "val_switch_count": 12,
+      "test_switch_count": 12,
+      "train_metrics": {
+        "accuracy": 0.8617672790901137,
+        "macro_f1": 0.7496830904986143,
+        "qwk": 0.9612515694837817,
+        "mae": 0.13910761154855644
+      },
+      "val_metrics": {
+        "accuracy": 0.7224489795918367,
+        "macro_f1": 0.7167203563544623,
+        "qwk": 0.8565077336740942,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.5874690245860366,
+        "qwk": 0.842250368392168,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 8,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7463780764700949,
+        "qwk": 0.9597356335877476,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812622354973097,
+        "qwk": 0.8366709089807192,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 8,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7463780764700949,
+        "qwk": 0.9597356335877476,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812622354973097,
+        "qwk": 0.8366709089807192,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 8,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7463780764700949,
+        "qwk": 0.9597356335877476,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812622354973097,
+        "qwk": 0.8366709089807192,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 13,
+      "val_switch_count": 8,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8565179352580927,
+        "macro_f1": 0.7463780764700949,
+        "qwk": 0.9597356335877476,
+        "mae": 0.14435695538057744
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812622354973097,
+        "qwk": 0.8366709089807192,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "formal4__2to1__ref_expected_ge_1p735717",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 10,
+      "val_switch_count": 8,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7456763700392308,
+        "qwk": 0.9594966569934835,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6081632653061224,
+        "macro_f1": 0.5841977312197681,
+        "qwk": 0.8377195450865625,
+        "mae": 0.46122448979591835
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p530801",
+        "subset18__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p530801",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.530801,
+          "val_switch_count": 2,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7068656417741783,
+            "qwk": 0.8513017788448665,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 10,
+      "val_switch_count": 8,
+      "test_switch_count": 7,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7456763700392308,
+        "qwk": 0.9594966569934835,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.715425384112455,
+        "qwk": 0.8590308760002833,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812622354973097,
+        "qwk": 0.8366709089807192,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7454864140523056,
+        "qwk": 0.9594938204155161,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7454864140523056,
+        "qwk": 0.9594938204155161,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7454864140523056,
+        "qwk": 0.9594938204155161,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 14,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8556430446194225,
+        "macro_f1": 0.7454864140523056,
+        "qwk": 0.9594938204155161,
+        "mae": 0.1452318460192476
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "formal4__2to1__ref_expected_ge_1p735717",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 11,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8547681539807525,
+        "macro_f1": 0.7447850780235359,
+        "qwk": 0.9592548523379413,
+        "mae": 0.14610673665791776
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_conf_ge_0p486181",
+        "subset18__2to1__ref_conf_le_0p394121",
+        "frontier6__1to0__ref_expected_ge_1p290623"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 4,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.7057985072597749,
+            "qwk": 0.8512792130117298,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_expected_ge_1p290623",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.290623,
+          "val_switch_count": 4,
+          "train_switch_count": 2,
+          "val_metrics": {
+            "accuracy": 0.7061224489795919,
+            "macro_f1": 0.704649450117832,
+            "qwk": 0.8525689810799809,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 11,
+      "val_switch_count": 10,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8547681539807525,
+        "macro_f1": 0.7447850780235359,
+        "qwk": 0.9592548523379413,
+        "mae": 0.14610673665791776
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7143678908810488,
+        "qwk": 0.8590096590556967,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6122448979591837,
+        "macro_f1": 0.587371923024097,
+        "qwk": 0.8419389058474595,
+        "mae": 0.4530612244897959
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 20,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7493976574376294,
+        "qwk": 0.9610115773923326,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 20,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7493976574376294,
+        "qwk": 0.9610115773923326,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 20,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7493976574376294,
+        "qwk": 0.9610115773923326,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "teacher11__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 20,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8608923884514436,
+        "macro_f1": 0.7493976574376294,
+        "qwk": 0.9610115773923326,
+        "mae": 0.1399825021872266
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7481324002176346,
+        "qwk": 0.9605316183737727,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5810873302055334,
+        "qwk": 0.833829418651368,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "softldcal__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7481324002176346,
+        "qwk": 0.9605316183737727,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5810873302055334,
+        "qwk": 0.833829418651368,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "softldcal__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7481324002176346,
+        "qwk": 0.9605316183737727,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5810873302055334,
+        "qwk": 0.833829418651368,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "softldcal__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__alt_conf_le_0p690802"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__alt_conf_le_0p690802",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "alt_conf",
+          "op": "<=",
+          "threshold": 0.690802,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 8,
+      "train_metrics": {
+        "accuracy": 0.8591426071741033,
+        "macro_f1": 0.7481324002176346,
+        "qwk": 0.9605316183737727,
+        "mae": 0.14173228346456693
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5810873302055334,
+        "qwk": 0.833829418651368,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "softldcal__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 18,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8573928258967629,
+        "macro_f1": 0.7466065274751448,
+        "qwk": 0.9600502966466236,
+        "mae": 0.14348206474190725
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "formal4__2to1__ref_expected_ge_1p735717"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "formal4__2to1__ref_expected_ge_1p735717",
+          "candidate_name": "formal4",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_expected",
+          "op": ">=",
+          "threshold": 1.735717,
+          "val_switch_count": 2,
+          "train_switch_count": 4,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8600174978127734,
+        "macro_f1": 0.7486893791190592,
+        "qwk": 0.9607729647615909,
+        "mae": 0.14085739282589677
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "routeaug6__2to1__ref_margin_ge_0p21403",
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "subset18__2to1__ref_conf_le_0p394121"
+      ],
+      "rules": [
+        {
+          "name": "routeaug6__2to1__ref_margin_ge_0p21403",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.21403,
+          "val_switch_count": 1,
+          "train_switch_count": 8,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        },
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "subset18__2to1__ref_conf_le_0p394121",
+          "candidate_name": "subset18",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 3,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 9,
+      "train_metrics": {
+        "accuracy": 0.8600174978127734,
+        "macro_f1": 0.7486893791190592,
+        "qwk": 0.9607729647615909,
+        "mae": 0.14085739282589677
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6040816326530613,
+        "macro_f1": 0.5812720780142774,
+        "qwk": 0.8369926813040586,
+        "mae": 0.46530612244897956
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "frontier6__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5758619137800397,
+        "qwk": 0.8359221413294735,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "routeaug6__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "routeaug6__2to1__ref_conf_le_0p394121",
+          "candidate_name": "routeaug6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5758619137800397,
+        "qwk": 0.8359221413294735,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "softldcal__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "softldcal__2to1__ref_conf_le_0p394121",
+          "candidate_name": "softldcal",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5758619137800397,
+        "qwk": 0.8359221413294735,
+        "mae": 0.46938775510204084
+      }
+    },
+    {
+      "rule_count": 3,
+      "rule_names": [
+        "frontier6__1to0__ref_margin_ge_0p388644",
+        "teacher11__2to1__ref_conf_le_0p394121",
+        "frontier6__2to1__ref_conf_ge_0p486181"
+      ],
+      "rules": [
+        {
+          "name": "frontier6__1to0__ref_margin_ge_0p388644",
+          "candidate_name": "frontier6",
+          "pair_from": 1,
+          "pair_to": 0,
+          "feature_name": "ref_margin",
+          "op": ">=",
+          "threshold": 0.388644,
+          "val_switch_count": 3,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.710204081632653,
+            "macro_f1": 0.7077468113809173,
+            "qwk": 0.8533461031964564,
+            "mae": 0.37142857142857144
+          }
+        },
+        {
+          "name": "teacher11__2to1__ref_conf_le_0p394121",
+          "candidate_name": "teacher11",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": "<=",
+          "threshold": 0.394121,
+          "val_switch_count": 2,
+          "train_switch_count": 6,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7040084989170354,
+            "qwk": 0.8534885173912655,
+            "mae": 0.37551020408163266
+          }
+        },
+        {
+          "name": "frontier6__2to1__ref_conf_ge_0p486181",
+          "candidate_name": "frontier6",
+          "pair_from": 2,
+          "pair_to": 1,
+          "feature_name": "ref_conf",
+          "op": ">=",
+          "threshold": 0.486181,
+          "val_switch_count": 1,
+          "train_switch_count": 5,
+          "val_metrics": {
+            "accuracy": 0.7020408163265306,
+            "macro_f1": 0.7035023981094234,
+            "qwk": 0.850219772864187,
+            "mae": 0.3795918367346939
+          }
+        }
+      ],
+      "train_switch_count": 17,
+      "val_switch_count": 6,
+      "test_switch_count": 10,
+      "train_metrics": {
+        "accuracy": 0.8582677165354331,
+        "macro_f1": 0.7475006718382271,
+        "qwk": 0.9602916514457822,
+        "mae": 0.1426071741032371
+      },
+      "val_metrics": {
+        "accuracy": 0.7183673469387755,
+        "macro_f1": 0.7150069908150097,
+        "qwk": 0.8587457867660103,
+        "mae": 0.35918367346938773
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5758619137800397,
+        "qwk": 0.8359221413294735,
+        "mae": 0.46938775510204084
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+D2/KOA-实验矩阵表-v3-3innovations-digital-knee-xray.md
+D2/README.md
+D2/c0/stage_summary.json
+D2/c1/shot05/seed42/stage_summary.json
+D2/c1/shot05/seed42/support_eval/support_cutpoints.json
+D2/c1/shot05/seed42/support_eval/support_metrics.json
+D2/c1/shot05/seed42/test_eval/test_cutpoints.json
+D2/c1/shot05/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot05/seed42/test_eval/test_metrics.json
+D2/c1/shot05/seed52/stage_summary.json
+D2/c1/shot05/seed52/support_eval/support_cutpoints.json
+D2/c1/shot05/seed52/support_eval/support_metrics.json
+D2/c1/shot05/seed52/test_eval/test_cutpoints.json
+D2/c1/shot05/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot05/seed52/test_eval/test_metrics.json
+D2/c1/shot05/seed62/stage_summary.json
+D2/c1/shot05/seed62/support_eval/support_cutpoints.json
+D2/c1/shot05/seed62/support_eval/support_metrics.json
+D2/c1/shot05/seed62/test_eval/test_cutpoints.json
+D2/c1/shot05/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot05/seed62/test_eval/test_metrics.json
+D2/c1/shot10/seed42/stage_summary.json
+D2/c1/shot10/seed42/support_eval/support_cutpoints.json
+D2/c1/shot10/seed42/support_eval/support_metrics.json
+D2/c1/shot10/seed42/test_eval/test_cutpoints.json
+D2/c1/shot10/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot10/seed42/test_eval/test_metrics.json
+D2/c1/shot10/seed52/stage_summary.json
+D2/c1/shot10/seed52/support_eval/support_cutpoints.json
+D2/c1/shot10/seed52/support_eval/support_metrics.json
+D2/c1/shot10/seed52/test_eval/test_cutpoints.json
+D2/c1/shot10/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot10/seed52/test_eval/test_metrics.json
+D2/c1/shot10/seed62/stage_summary.json
+D2/c1/shot10/seed62/support_eval/support_cutpoints.json
+D2/c1/shot10/seed62/support_eval/support_metrics.json
+D2/c1/shot10/seed62/test_eval/test_cutpoints.json
+D2/c1/shot10/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c1/shot10/seed62/test_eval/test_metrics.json
+D2/c2/shot05/seed42/stage_summary.json
+D2/c2/shot05/seed42/support_eval/support_cutpoints.json
+D2/c2/shot05/seed42/support_eval/support_metrics.json
+D2/c2/shot05/seed42/test_eval/test_cutpoints.json
+D2/c2/shot05/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot05/seed42/test_eval/test_metrics.json
+D2/c2/shot05/seed52/stage_summary.json
+D2/c2/shot05/seed52/support_eval/support_cutpoints.json
+D2/c2/shot05/seed52/support_eval/support_metrics.json
+D2/c2/shot05/seed52/test_eval/test_cutpoints.json
+D2/c2/shot05/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot05/seed52/test_eval/test_metrics.json
+D2/c2/shot05/seed62/stage_summary.json
+D2/c2/shot05/seed62/support_eval/support_cutpoints.json
+D2/c2/shot05/seed62/support_eval/support_metrics.json
+D2/c2/shot05/seed62/test_eval/test_cutpoints.json
+D2/c2/shot05/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot05/seed62/test_eval/test_metrics.json
+D2/c2/shot10/seed42/stage_summary.json
+D2/c2/shot10/seed42/support_eval/support_cutpoints.json
+D2/c2/shot10/seed42/support_eval/support_metrics.json
+D2/c2/shot10/seed42/test_eval/test_cutpoints.json
+D2/c2/shot10/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot10/seed42/test_eval/test_metrics.json
+D2/c2/shot10/seed52/stage_summary.json
+D2/c2/shot10/seed52/support_eval/support_cutpoints.json
+D2/c2/shot10/seed52/support_eval/support_metrics.json
+D2/c2/shot10/seed52/test_eval/test_cutpoints.json
+D2/c2/shot10/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot10/seed52/test_eval/test_metrics.json
+D2/c2/shot10/seed62/stage_summary.json
+D2/c2/shot10/seed62/support_eval/support_cutpoints.json
+D2/c2/shot10/seed62/support_eval/support_metrics.json
+D2/c2/shot10/seed62/test_eval/test_cutpoints.json
+D2/c2/shot10/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c2/shot10/seed62/test_eval/test_metrics.json
+D2/c3/shot05/seed42/stage_summary.json
+D2/c3/shot05/seed42/support_eval/support_cutpoints.json
+D2/c3/shot05/seed42/support_eval/support_metrics.json
+D2/c3/shot05/seed42/test_eval/test_cutpoints.json
+D2/c3/shot05/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot05/seed42/test_eval/test_metrics.json
+D2/c3/shot05/seed52/stage_summary.json
+D2/c3/shot05/seed52/support_eval/support_cutpoints.json
+D2/c3/shot05/seed52/support_eval/support_metrics.json
+D2/c3/shot05/seed52/test_eval/test_cutpoints.json
+D2/c3/shot05/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot05/seed52/test_eval/test_metrics.json
+D2/c3/shot05/seed62/stage_summary.json
+D2/c3/shot05/seed62/support_eval/support_cutpoints.json
+D2/c3/shot05/seed62/support_eval/support_metrics.json
+D2/c3/shot05/seed62/test_eval/test_cutpoints.json
+D2/c3/shot05/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot05/seed62/test_eval/test_metrics.json
+D2/c3/shot10/seed42/stage_summary.json
+D2/c3/shot10/seed42/support_eval/support_cutpoints.json
+D2/c3/shot10/seed42/support_eval/support_metrics.json
+D2/c3/shot10/seed42/test_eval/test_cutpoints.json
+D2/c3/shot10/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot10/seed42/test_eval/test_metrics.json
+D2/c3/shot10/seed52/stage_summary.json
+D2/c3/shot10/seed52/support_eval/support_cutpoints.json
+D2/c3/shot10/seed52/support_eval/support_metrics.json
+D2/c3/shot10/seed52/test_eval/test_cutpoints.json
+D2/c3/shot10/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot10/seed52/test_eval/test_metrics.json
+D2/c3/shot10/seed62/stage_summary.json
+D2/c3/shot10/seed62/support_eval/support_cutpoints.json
+D2/c3/shot10/seed62/support_eval/support_metrics.json
+D2/c3/shot10/seed62/test_eval/test_cutpoints.json
+D2/c3/shot10/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c3/shot10/seed62/test_eval/test_metrics.json
+D2/c4/shot05/seed42/stage_summary.json
+D2/c4/shot05/seed42/support_eval/support_cutpoints.json
+D2/c4/shot05/seed42/support_eval/support_metrics.json
+D2/c4/shot05/seed42/test_eval/test_cutpoints.json
+D2/c4/shot05/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot05/seed42/test_eval/test_metrics.json
+D2/c4/shot05/seed52/stage_summary.json
+D2/c4/shot05/seed52/support_eval/support_cutpoints.json
+D2/c4/shot05/seed52/support_eval/support_metrics.json
+D2/c4/shot05/seed52/test_eval/test_cutpoints.json
+D2/c4/shot05/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot05/seed52/test_eval/test_metrics.json
+D2/c4/shot05/seed62/stage_summary.json
+D2/c4/shot05/seed62/support_eval/support_cutpoints.json
+D2/c4/shot05/seed62/support_eval/support_metrics.json
+D2/c4/shot05/seed62/test_eval/test_cutpoints.json
+D2/c4/shot05/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot05/seed62/test_eval/test_metrics.json
+D2/c4/shot10/seed42/stage_summary.json
+D2/c4/shot10/seed42/support_eval/support_cutpoints.json
+D2/c4/shot10/seed42/support_eval/support_metrics.json
+D2/c4/shot10/seed42/test_eval/test_cutpoints.json
+D2/c4/shot10/seed42/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot10/seed42/test_eval/test_metrics.json
+D2/c4/shot10/seed52/stage_summary.json
+D2/c4/shot10/seed52/support_eval/support_cutpoints.json
+D2/c4/shot10/seed52/support_eval/support_metrics.json
+D2/c4/shot10/seed52/test_eval/test_cutpoints.json
+D2/c4/shot10/seed52/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot10/seed52/test_eval/test_metrics.json
+D2/c4/shot10/seed62/stage_summary.json
+D2/c4/shot10/seed62/support_eval/support_cutpoints.json
+D2/c4/shot10/seed62/support_eval/support_metrics.json
+D2/c4/shot10/seed62/test_eval/test_cutpoints.json
+D2/c4/shot10/seed62/test_eval/test_image_bootstrap_ci.json
+D2/c4/shot10/seed62/test_eval/test_metrics.json
+D2/d2_experiment_summary.json
+D2/d2_protocol_audit.json
+D2/digital_knee_target_idspae_recon_split.csv
+D2/digital_knee_target_ncbt_idspae_recon_split.csv
+D2/digital_knee_target_raw_split.csv
+D2/koa-thesis-framework-package-v3-3innovations-digital-knee-xray.md
+D2/m0/README.md
+D2/m0/stage_summary.json
+D2/m1/README.md
+D2/m1/stage_summary.json
+D2/m1/target_eval/tta_1/test_cutpoints.json
+D2/m1/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m1/target_eval/tta_1/test_metrics.json
+D2/m2/README.md
+D2/m2/stage_summary.json
+D2/m2/target_eval/tta_1/test_cutpoints.json
+D2/m2/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m2/target_eval/tta_1/test_metrics.json
+D2/m3/README.md
+D2/m3/stage_summary.json
+D2/m3/target_eval/tta_1/test_cutpoints.json
+D2/m3/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m3/target_eval/tta_1/test_metrics.json
+D2/m4/README.md
+D2/m4/stage_summary.json
+D2/m4/target_eval/tta_1/test_cutpoints.json
+D2/m4/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m4/target_eval/tta_1/test_metrics.json
+D2/m5/README.md
+D2/m5/stage_summary.json
+D2/m5/target_eval/tta_1/test_cutpoints.json
+D2/m5/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m5/target_eval/tta_1/test_metrics.json
+D2/m6/README.md
+D2/m6/stage_summary.json
+D2/m6/target_eval/tta_1/test_cutpoints.json
+D2/m6/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m6/target_eval/tta_1/test_metrics.json
+D2/m7/README.md
+D2/m7/stage_summary.json
+D2/m7/target_eval/tta_1/test_cutpoints.json
+D2/m7/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m7/target_eval/tta_1/test_metrics.json
+D2/m8/README.md
+D2/m8/stage_summary.json
+D2/m8/target_eval/tta_1/test_cutpoints.json
+D2/m8/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m8/target_eval/tta_1/test_metrics.json
+D2/m9/README.md
+D2/m9/stage_summary.json
+D2/m9/target_eval/tta_1/test_cutpoints.json
+D2/m9/target_eval/tta_1/test_image_bootstrap_ci.json
+D2/m9/target_eval/tta_1/test_metrics.json
+D2/protocol_ab_main_table.csv
+D2/protocol_c_main_table.csv
+D2/protocol_c_mean_table.csv
+D2/recon/source_B_ncbt_idspae_recon_images/0Normal/NormalG0 (1).png
+D2/recon/source_B_ncbt_idspae_recon_images/0Normal/NormalG0 (10).png
+D2/recon/source_B_ncbt_idspae_recon_images/0Normal/NormalG0 (100).png
+D2/recon/source_B_ncbt_idspae_recon_images/0Normal/NormalG0 (101).png
+D2/recon/source_B_ncbt_idspae_recon_images/0Normal/NormalG0 (102).png
+D2/recon/source_B_ncbt_idspae_recon_images/1Doubtful/DoubtfulG1 (1).png
+D2/recon/source_B_ncbt_idspae_recon_images/1Doubtful/DoubtfulG1 (10).png
+D2/recon/source_B_ncbt_idspae_recon_images/1Doubtful/DoubtfulG1 (100).png
+D2/recon/source_B_ncbt_idspae_recon_images/1Doubtful/DoubtfulG1 (101).png
+D2/recon/source_B_ncbt_idspae_recon_images/1Doubtful/DoubtfulG1 (102).png
+D2/recon/source_B_ncbt_idspae_recon_images/2Mild/MildG2 (1).png
+D2/recon/source_B_ncbt_idspae_recon_images/2Mild/MildG2 (10).png
+D2/recon/source_B_ncbt_idspae_recon_images/2Mild/MildG2 (100).png
+D2/recon/source_B_ncbt_idspae_recon_images/2Mild/MildG2 (101).png
+D2/recon/source_B_ncbt_idspae_recon_images/2Mild/MildG2 (102).png
+D2/recon/source_B_ncbt_idspae_recon_images/3Moderate/ModerateG3 (1).png
+D2/recon/source_B_ncbt_idspae_recon_images/3Moderate/ModerateG3 (10).png
+D2/recon/source_B_ncbt_idspae_recon_images/3Moderate/ModerateG3 (100).png
+D2/recon/source_B_ncbt_idspae_recon_images/3Moderate/ModerateG3 (101).png
+D2/recon/source_B_ncbt_idspae_recon_images/3Moderate/ModerateG3 (102).png
+D2/recon/source_B_ncbt_idspae_recon_images/4Severe/SevereG4 (1).png
+D2/recon/source_B_ncbt_idspae_recon_images/4Severe/SevereG4 (10).png
+D2/recon/source_B_ncbt_idspae_recon_images/4Severe/SevereG4 (100).png
+D2/recon/source_B_ncbt_idspae_recon_images/4Severe/SevereG4 (101).png
+D2/recon/source_B_ncbt_idspae_recon_images/4Severe/SevereG4 (102).png
+D2/run_d2_digital_knee_target.py
+D2/support_sets/ncbt_idspae_support_shot05_seed42.csv
+D2/support_sets/ncbt_idspae_support_shot05_seed52.csv
+D2/support_sets/ncbt_idspae_support_shot05_seed62.csv
+D2/support_sets/ncbt_idspae_support_shot10_seed42.csv
+D2/support_sets/ncbt_idspae_support_shot10_seed52.csv
+D2/support_sets/ncbt_idspae_support_shot10_seed62.csv
+D2/target_split_audit.json
+MANIFEST.txt
+README_D2_PROTOCOL_EVIDENCE.md
+final/artifacts/best_target_test_image_bootstrap_ci.json
+final/artifacts/best_target_val_image_bootstrap_ci.json
+final/artifacts/evidence_ablation_summary.csv
+final/reports/evidence_gap_response_20260628.md
+final/scripts/bootstrap_ci_from_predictions.py

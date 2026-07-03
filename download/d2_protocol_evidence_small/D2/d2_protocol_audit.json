@@ -1,0 +1,28 @@
+{
+  "experiment": "D2 DigitalKnee target-domain protocol",
+  "target_domain": "Digital Knee X-ray Images / source_B",
+  "image_level_only": true,
+  "raw_target_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_raw_split.csv",
+  "idspae_target_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_idspae_recon_split.csv",
+  "ncbt_idspae_target_csv": "/data/home/panxing/pythonProject/exp-draft-v2/D2/digital_knee_target_ncbt_idspae_recon_split.csv",
+  "support_shots": [
+    5,
+    10
+  ],
+  "support_seeds": [
+    42,
+    52,
+    62
+  ],
+  "duplicate_hashes": 15,
+  "removed_duplicate_rows": 17,
+  "notes": [
+    "无患者级元数据，当前全部结果按分层图像级协议解释。",
+    "已先按 image_hash 去重，再做固定随机种子的分层图像级切分。",
+    "Protocol A/B 复用既有源域 checkpoint，仅更换目标域评估数据。",
+    "M4/M8/M9 与 Protocol C 全部基于 target raw -> NCBT -> IDSP-AE -> recon 的目标域输入链。",
+    "Protocol C 以 M9 为统一起点，support 仅来自 target train+val pool，target-test 固定不参与选模。",
+    "C3 实际实现为 support 原型中心概率融合加 expected-KL 阈值搜索。"
+  ],
+  "summary_json": "/data/home/panxing/pythonProject/exp-draft-v2/D2/d2_experiment_summary.json"
+}

@@ -1,0 +1,40 @@
+{
+  "prediction_csv": "final/artifacts/best_target_val_predictions.csv",
+  "n_samples": 245,
+  "n_bootstrap": 10000,
+  "seed": 20260628,
+  "unit": "image",
+  "original_metrics": {
+    "accuracy": 0.7224489795918367,
+    "macro_f1": 0.7184277904072202,
+    "qwk": 0.8598217889409792,
+    "mae": 0.3551020408163265
+  },
+  "bootstrap": {
+    "accuracy": {
+      "mean": 0.7225693877551019,
+      "std": 0.028615634875742577,
+      "ci95_low": 0.6653061224489796,
+      "ci95_high": 0.7755102040816326
+    },
+    "macro_f1": {
+      "mean": 0.7162992834085058,
+      "std": 0.03034895910992352,
+      "ci95_low": 0.6563607458036641,
+      "ci95_high": 0.7744004291637286
+    },
+    "qwk": {
+      "mean": 0.8588828866950292,
+      "std": 0.023449815013709137,
+      "ci95_low": 0.8091955873918243,
+      "ci95_high": 0.9016295717258156
+    },
+    "mae": {
+      "mean": 0.3547930612244898,
+      "std": 0.04044376658447924,
+      "ci95_low": 0.27755102040816326,
+      "ci95_high": 0.43673469387755104
+    }
+  },
+  "interpretation_note": "Image-level bootstrap only. It does not imply patient-level uncertainty because the target dataset does not provide authoritative patient identifiers."
+}

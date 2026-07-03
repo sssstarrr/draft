@@ -1,0 +1,37 @@
+{
+  "bootstrap_unit": "image",
+  "n_samples": 245,
+  "n_bootstrap": 400,
+  "ci95": {
+    "qwk": {
+      "valid_replicates": 400,
+      "lower": 0.5197368053721706,
+      "upper": 0.66363946914784
+    },
+    "macro_f1": {
+      "valid_replicates": 400,
+      "lower": 0.25017752578699276,
+      "upper": 0.35764308762637115
+    },
+    "mae": {
+      "valid_replicates": 400,
+      "lower": 0.8120408163265306,
+      "upper": 0.9836734693877551
+    },
+    "adjacent_error_ratio": {
+      "valid_replicates": 400,
+      "lower": 0.46938775510204084,
+      "upper": 0.5918367346938775
+    },
+    "ovr_macro_auc": {
+      "valid_replicates": 400,
+      "lower": 0.7223327547127387,
+      "upper": 0.7854291637945416
+    },
+    "ece": {
+      "valid_replicates": 400,
+      "lower": 0.10366420660473809,
+      "upper": 0.20225320889513282
+    }
+  }
+}

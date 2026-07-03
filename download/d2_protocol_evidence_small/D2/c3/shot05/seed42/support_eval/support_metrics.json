@@ -1,0 +1,159 @@
+{
+  "accuracy": 0.56,
+  "macro_f1": 0.5056410256410258,
+  "weighted_f1": 0.5056410256410256,
+  "balanced_accuracy": 0.56,
+  "qwk": 0.8380952380952381,
+  "mae": 0.52,
+  "adjacent_error_ratio": 0.36,
+  "severe_error_ratio": 0.08,
+  "confusion_matrix": [
+    [
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      3
+    ]
+  ],
+  "per_class": {
+    "0": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "support": 5
+    },
+    "1": {
+      "precision": 0.5714285714285714,
+      "recall": 0.8,
+      "f1": 0.6666666666666666,
+      "support": 5
+    },
+    "2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "3": {
+      "precision": 0.375,
+      "recall": 0.6,
+      "f1": 0.46153846153846156,
+      "support": 5
+    },
+    "4": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "support": 5
+    }
+  },
+  "ovr_macro_auc": 0.78,
+  "ovr_micro_auc": 0.7892,
+  "binary_kl_ge2": {
+    "threshold": 0.5,
+    "accuracy": 0.8,
+    "sensitivity": 1.0,
+    "specificity": 0.5,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571428571428571,
+    "confusion_matrix": [
+      [
+        5,
+        5
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "roc_auc": 0.9466666666666667,
+    "best_youden_threshold": 0.7103601726565502,
+    "best_youden_index": 0.8666666666666667,
+    "best_youden_metrics": {
+      "threshold": 0.7103601726565502,
+      "accuracy": 0.92,
+      "sensitivity": 0.8666666666666667,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "recall": 0.8666666666666667,
+      "f1": 0.9285714285714286,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          2,
+          13
+        ]
+      ]
+    },
+    "pr_auc": 0.9715686274509803,
+    "pr_curve_points": {
+      "precision_head": [
+        0.6,
+        0.625,
+        0.6521739130434783,
+        0.6818181818181818,
+        0.7142857142857143
+      ],
+      "recall_head": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "threshold_head": [
+        0.0010110620203298113,
+        0.004116972825223225,
+        0.015779674911200036,
+        0.22610056939518577,
+        0.24758698410081897
+      ]
+    }
+  },
+  "ece": 0.2918466147375058,
+  "brier": 0.7100509205651574,
+  "nll": 1.3628227240104094,
+  "num_samples": 25,
+  "expected_kl_mean": 2.09691581453726,
+  "prototype_alpha": 0.5,
+  "prototype_temperature": 0.05,
+  "expected_cutpoints": [
+    0.875,
+    1.75,
+    1.75,
+    3.125
+  ]
+}
